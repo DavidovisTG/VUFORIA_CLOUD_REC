@@ -1,0 +1,5 @@
+{
+	"name": "forvuforiacloudtest",
+	"score": "10",
+	"url": "https://drive.google.com/uc?export=download&id=1VzNghj3wLO10Qd5_67zLfYiNe7NAtCUn"
+}

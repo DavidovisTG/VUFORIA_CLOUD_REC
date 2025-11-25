@@ -1,0 +1,10 @@
+# ninja log v5
+24	3185	7852456629600000	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	d2c2580eadb22186
+95	3196	7852456629800000	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	4f778682dc4c2c4
+13	3199	7852456628900000	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	31c9bba3b430a338
+50	3204	7852456629500000	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	da05ca01e52ba10d
+36	3212	7852456629300000	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	ddc12eea471f0508
+75	3530	7852456629700000	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	1725252261364379
+115	3552	7852456629900000	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	c474f96ca781ce2a
+2	3686	7852456628900000	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	fa0f73c43f3e5c0e
+3686	3870	7852456666700000	D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/6u3h676h/obj/arm64-v8a/libgame.so	ebfd4d689801c896

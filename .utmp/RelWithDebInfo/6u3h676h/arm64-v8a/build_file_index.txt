@@ -1,0 +1,2 @@
+D:\VIDEOGAMESUNITY\Vuforia Cloud Test\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+D:\VIDEOGAMESUNITY\Vuforia Cloud Test\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt
