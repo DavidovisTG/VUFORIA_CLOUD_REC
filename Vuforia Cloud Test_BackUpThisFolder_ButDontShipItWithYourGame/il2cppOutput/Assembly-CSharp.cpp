@@ -897,7 +897,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MetaDatos_t49C9148E9C434B9AFBF04AB96337DDB131
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:27>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:27>
 		String_t* L_0 = ___0_jsonString;
 		MetaDatos_t49C9148E9C434B9AFBF04AB96337DDB13145F683* L_1;
 		L_1 = JsonUtility_FromJson_TisMetaDatos_t49C9148E9C434B9AFBF04AB96337DDB13145F683_m97E56C758BDFC8E16493F8804B94F7E2F408884B(L_0, JsonUtility_FromJson_TisMetaDatos_t49C9148E9C434B9AFBF04AB96337DDB13145F683_m97E56C758BDFC8E16493F8804B94F7E2F408884B_RuntimeMethod_var);
@@ -924,7 +924,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaDatos__ctor_mB771E1F91969E3102DD65BC
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SimpleCloudRecon_Start_m5227C9B7F3A464FCEF6171F400019DD7926220A2 (SimpleCloudRecon_t010C72E409D4CBDD03B15362C985A21FC91C492E* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:46>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:46>
 		return;
 	}
 }
@@ -948,42 +948,42 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SimpleCloudRecon_Awake_mFE353B457CB0DE09
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:50>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:50>
 		CloudRecoBehaviour_tC7D7B2DFEAC8ACC756340E676F607A46496D1777* L_0;
 		L_0 = Component_GetComponent_TisCloudRecoBehaviour_tC7D7B2DFEAC8ACC756340E676F607A46496D1777_m62BF584234A10D7EFCD69019F15CA5A52BCF1874(__this, Component_GetComponent_TisCloudRecoBehaviour_tC7D7B2DFEAC8ACC756340E676F607A46496D1777_m62BF584234A10D7EFCD69019F15CA5A52BCF1874_RuntimeMethod_var);
 		__this->___mCloudRecoBehaviour = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___mCloudRecoBehaviour), (void*)L_0);
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:51>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:51>
 		CloudRecoBehaviour_tC7D7B2DFEAC8ACC756340E676F607A46496D1777* L_1 = __this->___mCloudRecoBehaviour;
 		Action_1_tBFF2F9CD8574F5BE0626C1C235918E0630FBBB91* L_2 = (Action_1_tBFF2F9CD8574F5BE0626C1C235918E0630FBBB91*)il2cpp_codegen_object_new(Action_1_tBFF2F9CD8574F5BE0626C1C235918E0630FBBB91_il2cpp_TypeInfo_var);
 		Action_1__ctor_mC51847B8CD3CD83F72BF054B77DBB468BCC98986(L_2, __this, (intptr_t)((void*)SimpleCloudRecon_OnInitialized_m86F6F4B9843E990BC093F1CD667F4FCF0BEA2675_RuntimeMethod_var), NULL);
 		NullCheck(L_1);
 		CloudRecoBehaviour_RegisterOnInitializedEventHandler_m1FF1F0DEC6DAD933B1F08F69E713B9B5DCE56BEE(L_1, L_2, NULL);
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:52>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:52>
 		CloudRecoBehaviour_tC7D7B2DFEAC8ACC756340E676F607A46496D1777* L_3 = __this->___mCloudRecoBehaviour;
 		Action_1_t524C672EBFE8D3DDCFD2EB22207E9E1E352DF9EC* L_4 = (Action_1_t524C672EBFE8D3DDCFD2EB22207E9E1E352DF9EC*)il2cpp_codegen_object_new(Action_1_t524C672EBFE8D3DDCFD2EB22207E9E1E352DF9EC_il2cpp_TypeInfo_var);
 		Action_1__ctor_m96D5EA22B490AE9DBDB177BF4E7FDF9B9FD796A7(L_4, __this, (intptr_t)((void*)SimpleCloudRecon_OnInitError_mFB9B584A06F6F26C59476690379F987B72EF891A_RuntimeMethod_var), NULL);
 		NullCheck(L_3);
 		CloudRecoBehaviour_RegisterOnInitErrorEventHandler_m1B1BF3FCCE932A31438EA281FF09B50726E5B258(L_3, L_4, NULL);
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:53>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:53>
 		CloudRecoBehaviour_tC7D7B2DFEAC8ACC756340E676F607A46496D1777* L_5 = __this->___mCloudRecoBehaviour;
 		Action_1_t2E330B9E262A16BFCD0C9A6382144829E242808E* L_6 = (Action_1_t2E330B9E262A16BFCD0C9A6382144829E242808E*)il2cpp_codegen_object_new(Action_1_t2E330B9E262A16BFCD0C9A6382144829E242808E_il2cpp_TypeInfo_var);
 		Action_1__ctor_m7705345C7E4D377892000B5ECBE238EA6EE4A252(L_6, __this, (intptr_t)((void*)SimpleCloudRecon_OnUpdateError_m8EA4BB82FE3B6E2CEF5E3C0B6A210154C7045D70_RuntimeMethod_var), NULL);
 		NullCheck(L_5);
 		CloudRecoBehaviour_RegisterOnUpdateErrorEventHandler_m0E0C2769BA0690578AC1E422EB4ABD2F07C7AB10(L_5, L_6, NULL);
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:54>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:54>
 		CloudRecoBehaviour_tC7D7B2DFEAC8ACC756340E676F607A46496D1777* L_7 = __this->___mCloudRecoBehaviour;
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_8 = (Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C*)il2cpp_codegen_object_new(Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C_il2cpp_TypeInfo_var);
 		Action_1__ctor_mA8C3AC97D1F076EA5D1D0C10CEE6BD3E94711501(L_8, __this, (intptr_t)((void*)SimpleCloudRecon_OnStateChanged_m0F4AC3755A2B6645597D0C1BDF736624B3D74D33_RuntimeMethod_var), NULL);
 		NullCheck(L_7);
 		CloudRecoBehaviour_RegisterOnStateChangedEventHandler_mD617C992484BFD9B43F54D836DA4AA34FD6A4AEC(L_7, L_8, NULL);
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:55>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:55>
 		CloudRecoBehaviour_tC7D7B2DFEAC8ACC756340E676F607A46496D1777* L_9 = __this->___mCloudRecoBehaviour;
 		Action_1_t01BA2483725D6122DDFED99A8697C001AFE4AE98* L_10 = (Action_1_t01BA2483725D6122DDFED99A8697C001AFE4AE98*)il2cpp_codegen_object_new(Action_1_t01BA2483725D6122DDFED99A8697C001AFE4AE98_il2cpp_TypeInfo_var);
 		Action_1__ctor_mD43A23947A9468C8062F471F7E737A271E9CECFF(L_10, __this, (intptr_t)((void*)SimpleCloudRecon_OnNewSearchResult_m788417EC731471B6BCE61EDAF63968CC3822CFA6_RuntimeMethod_var), NULL);
 		NullCheck(L_9);
 		CloudRecoBehaviour_RegisterOnNewSearchResultEventHandler_m2333CCA636852D484910215E593096B4171C3AF9(L_9, L_10, NULL);
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:56>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:56>
 		return;
 	}
 }
@@ -1006,42 +1006,42 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SimpleCloudRecon_OnDestroy_m49E8B358920F
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:60>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:60>
 		CloudRecoBehaviour_tC7D7B2DFEAC8ACC756340E676F607A46496D1777* L_0 = __this->___mCloudRecoBehaviour;
 		Action_1_tBFF2F9CD8574F5BE0626C1C235918E0630FBBB91* L_1 = (Action_1_tBFF2F9CD8574F5BE0626C1C235918E0630FBBB91*)il2cpp_codegen_object_new(Action_1_tBFF2F9CD8574F5BE0626C1C235918E0630FBBB91_il2cpp_TypeInfo_var);
 		Action_1__ctor_mC51847B8CD3CD83F72BF054B77DBB468BCC98986(L_1, __this, (intptr_t)((void*)SimpleCloudRecon_OnInitialized_m86F6F4B9843E990BC093F1CD667F4FCF0BEA2675_RuntimeMethod_var), NULL);
 		NullCheck(L_0);
 		bool L_2;
 		L_2 = CloudRecoBehaviour_UnregisterOnInitializedEventHandler_mF1E6ED88F60E62EDF9BD531DF3D4CD18A02E2C2C(L_0, L_1, NULL);
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:61>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:61>
 		CloudRecoBehaviour_tC7D7B2DFEAC8ACC756340E676F607A46496D1777* L_3 = __this->___mCloudRecoBehaviour;
 		Action_1_t524C672EBFE8D3DDCFD2EB22207E9E1E352DF9EC* L_4 = (Action_1_t524C672EBFE8D3DDCFD2EB22207E9E1E352DF9EC*)il2cpp_codegen_object_new(Action_1_t524C672EBFE8D3DDCFD2EB22207E9E1E352DF9EC_il2cpp_TypeInfo_var);
 		Action_1__ctor_m96D5EA22B490AE9DBDB177BF4E7FDF9B9FD796A7(L_4, __this, (intptr_t)((void*)SimpleCloudRecon_OnInitError_mFB9B584A06F6F26C59476690379F987B72EF891A_RuntimeMethod_var), NULL);
 		NullCheck(L_3);
 		bool L_5;
 		L_5 = CloudRecoBehaviour_UnregisterOnInitErrorEventHandler_m23FD7BF6C4C1D2F0B410C9FF5723967404945177(L_3, L_4, NULL);
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:62>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:62>
 		CloudRecoBehaviour_tC7D7B2DFEAC8ACC756340E676F607A46496D1777* L_6 = __this->___mCloudRecoBehaviour;
 		Action_1_t2E330B9E262A16BFCD0C9A6382144829E242808E* L_7 = (Action_1_t2E330B9E262A16BFCD0C9A6382144829E242808E*)il2cpp_codegen_object_new(Action_1_t2E330B9E262A16BFCD0C9A6382144829E242808E_il2cpp_TypeInfo_var);
 		Action_1__ctor_m7705345C7E4D377892000B5ECBE238EA6EE4A252(L_7, __this, (intptr_t)((void*)SimpleCloudRecon_OnUpdateError_m8EA4BB82FE3B6E2CEF5E3C0B6A210154C7045D70_RuntimeMethod_var), NULL);
 		NullCheck(L_6);
 		bool L_8;
 		L_8 = CloudRecoBehaviour_UnregisterOnUpdateErrorEventHandler_m9A13FFD0728046124A90D243F0E0AE8A3C3AB6BB(L_6, L_7, NULL);
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:63>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:63>
 		CloudRecoBehaviour_tC7D7B2DFEAC8ACC756340E676F607A46496D1777* L_9 = __this->___mCloudRecoBehaviour;
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_10 = (Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C*)il2cpp_codegen_object_new(Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C_il2cpp_TypeInfo_var);
 		Action_1__ctor_mA8C3AC97D1F076EA5D1D0C10CEE6BD3E94711501(L_10, __this, (intptr_t)((void*)SimpleCloudRecon_OnStateChanged_m0F4AC3755A2B6645597D0C1BDF736624B3D74D33_RuntimeMethod_var), NULL);
 		NullCheck(L_9);
 		bool L_11;
 		L_11 = CloudRecoBehaviour_UnregisterOnStateChangedEventHandler_m6B9C7CFD8D41B28579DDA5E0B9DFFB6EC1CE3171(L_9, L_10, NULL);
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:64>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:64>
 		CloudRecoBehaviour_tC7D7B2DFEAC8ACC756340E676F607A46496D1777* L_12 = __this->___mCloudRecoBehaviour;
 		Action_1_t01BA2483725D6122DDFED99A8697C001AFE4AE98* L_13 = (Action_1_t01BA2483725D6122DDFED99A8697C001AFE4AE98*)il2cpp_codegen_object_new(Action_1_t01BA2483725D6122DDFED99A8697C001AFE4AE98_il2cpp_TypeInfo_var);
 		Action_1__ctor_mD43A23947A9468C8062F471F7E737A271E9CECFF(L_13, __this, (intptr_t)((void*)SimpleCloudRecon_OnNewSearchResult_m788417EC731471B6BCE61EDAF63968CC3822CFA6_RuntimeMethod_var), NULL);
 		NullCheck(L_12);
 		bool L_14;
 		L_14 = CloudRecoBehaviour_UnregisterOnNewSearchResultEventHandler_m19C143094FA894C8CF8029C09AA029057EED999C(L_12, L_13, NULL);
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:65>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:65>
 		return;
 	}
 }
@@ -1056,10 +1056,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SimpleCloudRecon_OnInitialized_m86F6F4B9
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:68>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:68>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteral0C019E50CFD585AD0FE512F967393591B4259595, NULL);
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:69>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:69>
 		return;
 	}
 }
@@ -1075,7 +1075,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SimpleCloudRecon_OnInitError_mFB9B584A06
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:73>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:73>
 		Il2CppFakeBox<int32_t> L_0(InitError_tC04517E3DB17E87FEB08460A1ADB5DEE0F6FDF12_il2cpp_TypeInfo_var, (&___0_initError));
 		String_t* L_1;
 		L_1 = Enum_ToString_m946B0B83C4470457D0FF555D862022C72BB55741((Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2*)(&L_0), NULL);
@@ -1083,7 +1083,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SimpleCloudRecon_OnInitError_mFB9B584A06
 		L_2 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral45FAB8C2D6F34E46A937913FE9F311EEEC1C19B4, L_1, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_2, NULL);
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:74>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:74>
 		return;
 	}
 }
@@ -1099,7 +1099,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SimpleCloudRecon_OnUpdateError_m8EA4BB82
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:78>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:78>
 		Il2CppFakeBox<int32_t> L_0(QueryError_tEB494FF968665E22017781DF3E77DEE063DBFBA3_il2cpp_TypeInfo_var, (&___0_updateError));
 		String_t* L_1;
 		L_1 = Enum_ToString_m946B0B83C4470457D0FF555D862022C72BB55741((Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2*)(&L_0), NULL);
@@ -1107,7 +1107,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SimpleCloudRecon_OnUpdateError_m8EA4BB82
 		L_2 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral8463240B597E14A568ACA7C91222CE26EF0DB88C, L_1, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_2, NULL);
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:80>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:80>
 		return;
 	}
 }
@@ -1115,12 +1115,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SimpleCloudRecon_OnUpdateError_m8EA4BB82
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SimpleCloudRecon_OnStateChanged_m0F4AC3755A2B6645597D0C1BDF736624B3D74D33 (SimpleCloudRecon_t010C72E409D4CBDD03B15362C985A21FC91C492E* __this, bool ___0_scanning, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:83>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:83>
 		bool L_0 = ___0_scanning;
 		__this->___mIsScanning = L_0;
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:85>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:85>
 		bool L_1 = ___0_scanning;
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:89>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:89>
 		return;
 	}
 }
@@ -1134,13 +1134,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SimpleCloudRecon_OnNewSearchResult_m7884
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:94>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:94>
 		CloudRecoSearchResult_tE583336F5452284FC4BA3A1B192007DE7DCCB42E* L_0 = ___0_cloudRecoSearchResult;
 		NullCheck(L_0);
 		String_t* L_1 = L_0->___TargetName;
 		__this->___mTargetMetadata = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___mTargetMetadata), (void*)L_1);
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:95>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:95>
 		CloudRecoSearchResult_tE583336F5452284FC4BA3A1B192007DE7DCCB42E* L_2 = ___0_cloudRecoSearchResult;
 		NullCheck(L_2);
 		String_t* L_3 = L_2->___MetaData;
@@ -1148,7 +1148,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SimpleCloudRecon_OnNewSearchResult_m7884
 		L_4 = MetaDatos_CreateFromJSON_mC5700A7747283FBEB9755BBD25F1A65358533264(L_3, NULL);
 		__this->___metaDatosVuforia = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___metaDatosVuforia), (void*)L_4);
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:97>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:97>
 		MetaDatos_t49C9148E9C434B9AFBF04AB96337DDB13145F683* L_5 = __this->___metaDatosVuforia;
 		NullCheck(L_5);
 		String_t* L_6 = L_5->___url;
@@ -1156,11 +1156,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SimpleCloudRecon_OnNewSearchResult_m7884
 		L_7 = SimpleCloudRecon_GetAssetBundle_m46C311032908B6180CE56D05900C23BDE7977F67(__this, L_6, NULL);
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_8;
 		L_8 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_7, NULL);
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:100>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:100>
 		CloudRecoBehaviour_tC7D7B2DFEAC8ACC756340E676F607A46496D1777* L_9 = __this->___mCloudRecoBehaviour;
 		NullCheck(L_9);
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_9, (bool)0, NULL);
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:103>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:103>
 		ImageTargetBehaviour_t014481FC6A8B819C2BCE7922BA6BD53E1B23F120* L_10 = __this->___ImageTargetTemplate;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_11;
@@ -1171,7 +1171,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SimpleCloudRecon_OnNewSearchResult_m7884
 		}
 	}
 	{
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:106>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:106>
 		CloudRecoBehaviour_tC7D7B2DFEAC8ACC756340E676F607A46496D1777* L_12 = __this->___mCloudRecoBehaviour;
 		CloudRecoSearchResult_tE583336F5452284FC4BA3A1B192007DE7DCCB42E* L_13 = ___0_cloudRecoSearchResult;
 		ImageTargetBehaviour_t014481FC6A8B819C2BCE7922BA6BD53E1B23F120* L_14 = __this->___ImageTargetTemplate;
@@ -1185,7 +1185,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SimpleCloudRecon_OnNewSearchResult_m7884
 
 IL_0066:
 	{
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:108>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:108>
 		return;
 	}
 }
@@ -1235,7 +1235,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SimpleCloudRecon_OnGUI_m6B7F2BE1B11938D5
 	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D G_B3_1;
 	memset((&G_B3_1), 0, sizeof(G_B3_1));
 	{
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:132>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:132>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_0;
 		memset((&L_0), 0, sizeof(L_0));
 		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_0), (100.0f), (100.0f), (200.0f), (50.0f), NULL);
@@ -1263,7 +1263,7 @@ IL_002d:
 	{
 		il2cpp_codegen_runtime_class_init_inline(GUI_tA9CDB3D69DB13D51AD83ABDB587EF95947EC2D2A_il2cpp_TypeInfo_var);
 		GUI_Box_mB47BC44807774B77DB8B2BB548D339036544ACC4(G_B3_1, G_B3_0, NULL);
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:134>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:134>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_2;
 		memset((&L_2), 0, sizeof(L_2));
 		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_2), (100.0f), (200.0f), (200.0f), (50.0f), NULL);
@@ -1273,7 +1273,7 @@ IL_002d:
 		String_t* L_5;
 		L_5 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral8120B93D7DA20B47DEE41AADE3C2939C7533F6BF, L_4, NULL);
 		GUI_Box_mB47BC44807774B77DB8B2BB548D339036544ACC4(L_2, L_5, NULL);
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:137>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:137>
 		bool L_6 = __this->___mIsScanning;
 		if (L_6)
 		{
@@ -1281,7 +1281,7 @@ IL_002d:
 		}
 	}
 	{
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:139>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:139>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_7;
 		memset((&L_7), 0, sizeof(L_7));
 		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_7), (100.0f), (300.0f), (200.0f), (50.0f), NULL);
@@ -1294,18 +1294,18 @@ IL_002d:
 		}
 	}
 	{
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:142>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:142>
 		CloudRecoBehaviour_tC7D7B2DFEAC8ACC756340E676F607A46496D1777* L_9 = __this->___mCloudRecoBehaviour;
 		NullCheck(L_9);
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_9, (bool)1, NULL);
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:143>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:143>
 		__this->___mTargetMetadata = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___mTargetMetadata), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
 	}
 
 IL_00a9:
 	{
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:146>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:146>
 		return;
 	}
 }
@@ -1319,7 +1319,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SimpleCloudRecon__ctor_m4EB6AD30C1F56A98
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:36>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:36>
 		__this->___mTargetMetadata = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___mTargetMetadata), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
@@ -1392,13 +1392,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CGetAssetBundleU3Ed__13_MoveNext_m03D5
 IL_0017:
 	{
 		__this->___U3CU3E1__state = (-1);
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:111>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:111>
 		String_t* L_4 = __this->___url;
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_5;
 		L_5 = UnityWebRequestAssetBundle_GetAssetBundle_mA08565578A5E7A07140D4C6327FD9B51E14D99F9(L_4, NULL);
 		__this->___U3CwwwU3E5__2 = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CwwwU3E5__2), (void*)L_5);
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:112>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:112>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_6 = __this->___U3CwwwU3E5__2;
 		NullCheck(L_6);
 		UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C* L_7;
@@ -1412,7 +1412,7 @@ IL_0017:
 IL_0049:
 	{
 		__this->___U3CU3E1__state = (-1);
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:114>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:114>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_8 = __this->___U3CwwwU3E5__2;
 		NullCheck(L_8);
 		int32_t L_9;
@@ -1423,7 +1423,7 @@ IL_0049:
 		}
 	}
 	{
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:116>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:116>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_10 = __this->___U3CwwwU3E5__2;
 		NullCheck(L_10);
 		String_t* L_11;
@@ -1435,16 +1435,16 @@ IL_0049:
 
 IL_0070:
 	{
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:120>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:120>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_12 = __this->___U3CwwwU3E5__2;
 		AssetBundle_tB38418819A49060CD738CB21541649340F082943* L_13;
 		L_13 = DownloadHandlerAssetBundle_GetContent_m9E279B7987A8ADAB0D0B441BAB8C5A61C7DEB7C4(L_12, NULL);
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:121>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:121>
 		AssetBundle_tB38418819A49060CD738CB21541649340F082943* L_14 = L_13;
 		NullCheck(L_14);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_15;
 		L_15 = AssetBundle_GetAllAssetNames_m44504DB9E055412F0DF2071A769A243219708CC3(L_14, NULL);
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:122>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:122>
 		NullCheck(L_15);
 		int32_t L_16 = 0;
 		String_t* L_17 = (L_15)->GetAt(static_cast<il2cpp_array_size_t>(L_16));
@@ -1455,12 +1455,12 @@ IL_0070:
 		String_t* L_19;
 		L_19 = VirtualFuncInvoker0< String_t* >::Invoke(3, L_18);
 		V_2 = L_19;
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:123>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:123>
 		String_t* L_20 = V_2;
 		NullCheck(L_14);
 		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_21;
 		L_21 = AssetBundle_LoadAsset_m25926A405F3AB79A4DF2447F23A09957EC7F063E(L_14, L_20, NULL);
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:124>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:124>
 		SimpleCloudRecon_t010C72E409D4CBDD03B15362C985A21FC91C492E* L_22 = V_1;
 		NullCheck(L_22);
 		ImageTargetBehaviour_t014481FC6A8B819C2BCE7922BA6BD53E1B23F120* L_23 = L_22->___ImageTargetTemplate;
@@ -1474,7 +1474,7 @@ IL_0070:
 
 IL_00aa:
 	{
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/Scripts/SimpleCloudRecon.cs:127>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/Scripts/SimpleCloudRecon.cs:127>
 		return (bool)0;
 	}
 }
@@ -1553,7 +1553,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* VuforiaLicense_GetLicenseKey_m796D5
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:D:/VIDEOGAMESUNITY/Vuforia Cloud Test/Assets/VuforiaLicense.cs:12>
+		//<source_info:D:/VIDEOGAMESUNITY BACKUP/VUFORIA_CLOUD_REC/Assets/VuforiaLicense.cs:12>
 		return _stringLiteralCB987F71ACEA42D3F4629C04B5402B964F49DD72;
 	}
 }

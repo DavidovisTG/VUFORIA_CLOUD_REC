@@ -1,0 +1,17 @@
+D:\VIDEOGAMESUNITY BACKUP\VUFORIA_CLOUD_REC\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\GAToUnityCallbacks.h
+D:\VIDEOGAMESUNITY BACKUP\VUFORIA_CLOUD_REC\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\MacroEnd.h
+D:\VIDEOGAMESUNITY BACKUP\VUFORIA_CLOUD_REC\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\MacroHeaderBegin.h
+D:\VIDEOGAMESUNITY BACKUP\VUFORIA_CLOUD_REC\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\MacroSourceBegin.h
+D:\VIDEOGAMESUNITY BACKUP\VUFORIA_CLOUD_REC\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGAApplication.h
+D:\VIDEOGAMESUNITY BACKUP\VUFORIA_CLOUD_REC\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGAConfiguration.h
+D:\VIDEOGAMESUNITY BACKUP\VUFORIA_CLOUD_REC\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGADebug.h
+D:\VIDEOGAMESUNITY BACKUP\VUFORIA_CLOUD_REC\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGAEvents.h
+D:\VIDEOGAMESUNITY BACKUP\VUFORIA_CLOUD_REC\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGAInput.h
+D:\VIDEOGAMESUNITY BACKUP\VUFORIA_CLOUD_REC\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGASoftKeyboard.h
+D:\VIDEOGAMESUNITY BACKUP\VUFORIA_CLOUD_REC\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGASoftKeyboardCallbacks.h
+D:\VIDEOGAMESUNITY BACKUP\VUFORIA_CLOUD_REC\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGATypes.h
+D:\VIDEOGAMESUNITY BACKUP\VUFORIA_CLOUD_REC\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGAVersion.h
+D:\VIDEOGAMESUNITY BACKUP\VUFORIA_CLOUD_REC\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UnityToGACallbacks.h
+D:\VIDEOGAMESUNITY BACKUP\VUFORIA_CLOUD_REC\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UnityToGAConfigurationCallbacks.h
+D:\VIDEOGAMESUNITY BACKUP\VUFORIA_CLOUD_REC\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UnityToGAKeyEventCallbacks.h
+D:\VIDEOGAMESUNITY BACKUP\VUFORIA_CLOUD_REC\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UnityToGAMotionEventCallbacks.h

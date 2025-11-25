@@ -1,0 +1,2 @@
+D:\VIDEOGAMESUNITY BACKUP\VUFORIA_CLOUD_REC\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+D:\VIDEOGAMESUNITY BACKUP\VUFORIA_CLOUD_REC\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt
